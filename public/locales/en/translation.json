@@ -1,0 +1,197 @@
+{
+  "header": {
+    "company": "TokarCompany - manufacturing and construction company",
+    "contact": "Contact directly:",
+    "subtitle": "+3 80 (67) 175 56 30",
+    "work": "from 09:00 to 18:00 (Mon-Sun)",
+    "btntitle": "Free across Ukraine",
+    "btn": "Order a call",
+    "btn1": "Residential",
+    "btn2": "Commercial |",
+    "btn3": "Garden",
+    "link1": "Home",
+    "link2": "Catalog",
+    "link3": "Unique",
+    "link4": "About us",
+    "link5": "Contacts"
+  },
+  "secion1": {
+    "title": "We produce and install buildings of various types across Ukraine",
+    "subtitle": "Individually for your request, we will build a house, restaurant, bathhouse, gazebo, grill area or any other structure",
+    "btn": "Go to house catalog",
+    "sle": "> Bathhouse catalog"
+  },
+  "section2": {
+    "title": "Why choose us:",
+    "card1t": "Exclusive design",
+    "card1s": "has no analogues in Ukraine",
+    "card2t": "Model development",
+    "card2s": "Individual 3D visualization in our app",
+    "card3t": "Quality certificates",
+    "card3s": "Confirm our materials and components",
+    "card4t": "Turnkey service",
+    "card4s": "On average in X days from foundation installation to completion"
+  },
+  "section3": {
+    "title": "Project catalog",
+    "card2": "Commercial",
+    "card2t": "Section with resorts, hotels, restaurants, cafés and shops",
+    "link": "> View projects",
+    "card1": "Residential",
+    "card1t": "Section with houses, cottages, villas, estates and mansions",
+    "card3": "Garden",
+    "card3t": "Section with baths, gazebos, pergolas, garages, kitchens, playgrounds, BBQ areas"
+  },
+  "section4": {
+    "title": "What are our buildings made of?",
+    "card": "Creating a 3D model",
+    "cardt": "This is visualization of the building through a gadget screen. The model is created individually for the client. The main task of 3D visualization is to consider all details and show the final look using real materials and colors.",
+    "card1": "Measurements and foundation",
+    "card1t": "We visit the site, discuss the task, identify needs and take measurements. We build a load-bearing structure capable of withstanding building and weather loads.",
+    "card2": "Construction production",
+    "card2t": "At one of 4 factories across Ukraine we produce the structure according to the technical assignment agreed with you through a contract.",
+    "card3": "Installation works",
+    "card3t": "We carry out all work: from foundation to roofing. The building will be ready for use immediately. Plumbing is completed before project delivery."
+  },
+  "section5": {
+    "title": "",
+    "card1": "Tochilov Alexander Nikolaevich",
+    "card1t": "A quote about the company from its head."
+  },
+  "section51": {
+    "card1": "21 years",
+    "card1t": "We have been working in Ukraine since 1998",
+    "card2": "300+",
+    "card2t": "Varieties of buildings",
+    "card3": "up to 7%",
+    "card3t": "Moisture level of dried wood compliant with GOST standards",
+    "card4": "1.5 times",
+    "card4t": "Delivery cost lower than the market"
+  },
+  "section6": {
+    "title": "We divide into 3 types of buildings",
+    "card1": "Residential buildings",
+    "card1t1": "Profiled timber houses, Log houses, Frame houses, Block houses",
+    "card2": "Commercial",
+    "card2t": "Resorts, Hotels, Restaurants, Cafés, Shops",
+    "card3": "Garden & utility",
+    "card3t": "Wooden baths, Gazebos, Pergolas, Playgrounds, Garages, Wooden playhouses, BBQ zones, Kitchens"
+  },
+  "section7": {
+    "title": "Latest articles",
+    "card1": "Ready-made country house or self-build?",
+    "card1t": "Buy or build from scratch — an inevitable question when choosing country property."
+  },
+  "section8": {
+    "title": "Lorem ipsum dolor sit amet…",
+    "subtitle": "SEO text heading"
+  },
+  "footer": {
+    "t1": "Profiled timber houses",
+    "t2": "Frame houses",
+    "t3": "Block houses",
+    "t4": "Resorts",
+    "t5": "Hotels",
+    "t6": "Restaurants",
+    "t7": "Cafés",
+    "t8": "Shops",
+    "t9": "Wooden baths",
+    "t10": "Gazebos",
+    "t11": "Pergolas",
+    "t12": "Playgrounds",
+    "t13": "Garages",
+    "t14": "Wooden playhouses",
+    "t15": "BBQ zones",
+    "t16": "Kitchens",
+    "t17": "Contacts",
+    "t18": "Our works"
+  },
+  "catalog": {
+    "t1": "Houses, profiled timber houses, log houses, frame houses, block houses, cottages, villas, estates, mansions",
+    "tt2": "Commercial buildings",
+    "t2": "Resorts, Hotels, Restaurants, Cafés, Shops",
+    "tt3": "Garden and utility buildings",
+    "t3": "Wooden baths, Gazebos, Pergolas, Playgrounds, Garages, Wooden playhouses, BBQ zones, Kitchens",
+    "title": "Catalog of residential buildings",
+    "subtitle": "Subcategory",
+    "t1t": "Houses and residential buildings"
+  },
+  "csection1": {
+    "title": "No suitable project?",
+    "subtitle": "We will develop an individual project with a 3D model",
+    "btn": "Develop a project"
+  },
+  "infoPage": {
+    "btn": "Order a consultation if unsure",
+    "title": "Building characteristics:",
+    "card1": "20m²",
+    "card2": "2 floors",
+    "card3": "4x5m",
+    "subtiyle": "Foundation Style Windows & doors Interior finish",
+    "title2": "Barcelona",
+    "title3": "Technology: Gas block and brick house",
+    "title4": "Roof Facade Electricity Work process"
+  },
+  "info1": {
+    "t1": "Foundation",
+    "t2": "Style",
+    "t3": "Windows & entrance doors",
+    "t4": "Interior finish",
+    "t5": "Roof",
+    "t6": "Electricity"
+  },
+  "info2": {
+    "t": "Order a consultation if unsure",
+    "ts": "By submitting data, you agree to personal data processing"
+  },
+  "info3": {
+    "t": "Work process",
+    "cardt": "Process 1",
+    "cardts": "Communication with experts",
+    "cardt1": "Process 2",
+    "cardts1": "Communication with experts",
+    "c1": "Your introduction to the company representative."
+  },
+  "singlepage": {
+    "t": "Production photos"
+  },
+  "contact": {
+    "ti": "You can contact TokarMebel in these ways:",
+    "t1": "Phone:",
+    "t11": "Sales department:",
+    "t111": "+38 (098) 188 55 66",
+    "ts1": "Logistics department:",
+    "ts11": "+38 (067) 175 56 30",
+    "ts111": "Call the company",
+    "t2": "Email:"
+  },
+  "contact1": {
+    "ti": "You can contact TokarMebel in these ways:",
+    "t1": "Email:",
+    "t11": "Sales department:",
+    "t111": "sales.tokarmebel@gmail.com",
+    "ts1": "Logistics department:",
+    "ts11": "logistics.tokarmebel@gmail.com",
+    "ts111": "Write to email (we reply ...)",
+    "t2": "Email:"
+  },
+  "contact2": {
+    "ti": "You can contact TokarMebel in these ways:",
+    "t1": "Work schedule:",
+    "t11": "Mon - Fri:",
+    "t111": "9:00 to 18:00",
+    "ts1": "Sat - Sun:",
+    "ts11": "Closed",
+    "ts111": "Visit the office in person",
+    "t2": "Email:"
+  },
+  "contact3": {
+    "t": "Messengers:",
+    "t1": "Write in social media (we respond ...)"
+  },
+  "contact4": {
+    "t": "Company details:",
+    "card1": "Company name:",
+    "card1t": "Tokar Mebel"
+  }
+}
